@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+@font-face {
+    font-family: "poppins";
+    src: url("../public/fonts/Poppins/Poppins-Regular.ttf") format('ttf');
+    font-weight: normal;
+    font-style: normal;
+}
+
+:root {
+    --header: #94618E;
+    --sidebar-bg: #FFFFFF;
+    --text-color:#94618E;
+    --sidebar-text-color:#aeaeae;
+    --sidebar-text-hover: #aeaeae21;
+    --primary-color: #FB7D5B;
+    --primary-color-hover: #f88f71;
+    --bgcolor: #E6EBEE;
+    --btn-color:#c688bf;
+    --btn-color-hover:#8e5f88;
+    --header-icon-border:#AA7EA5;
+    --form-bg:#FFFFFF;
+    --profile-text:#303972;
+    --profile-text-hover:#8591d9;
+    --profile-yellow:#FCC43E;
+    --font-size:0.875rem  ;
+    --payment-history:#F4EFF3;
+    --payment-complete:#00A63E;
+    --strength-active:#ccecd7;
+    --strength-inactive:#f8d8cf;
+    --thead-Sl:#F3E8FF;
+    --tbody-Sl-hover:#f8f1fd;
+    
+    
+}
+

@@ -1,0 +1,83 @@
+
+h1, h2, h3, h4, h5, h6{
+  font-family: "poppins", sans-serif;
+}
+
+body {
+  font-family: "poppins", sans-serif;
+}
+
+.sidebar-links-custom:hover {
+  background-color: var(--sidebar-text-hover);
+  color: var(--text-color);
+  cursor: pointer;
+}
+
+.sidebar-links-custom {
+  color: #969BA0;
+}
+.hover-button{
+  color: var(--sidebar-bg);
+  background-color: var(--btn-color);
+}
+.hover-button:hover{
+  background-color: var( --btn-color-hover);
+  cursor: pointer;
+
+}
+.payment-history:hover{
+   background-color: var(--payment-history); 
+}
+.payment-status-pending{
+  color: var(--primary-color);
+}
+
+.payment-status-complete{
+  color: var(--payment-complete);
+}
+.payment-pending-button{
+  background-color: var(--primary-color);
+}
+
+.payment-complete-button{
+  background-color: var(--payment-complete);
+}
+
+.table-sl:hover{
+  background-color: var(--tbody-Sl-hover);
+}
+
+.strength-active{
+  background-color: var(--strength-active);
+  color: var(--payment-complete);
+  border-color: var(--payment-complete);
+}
+
+.strength-inactive{
+  background-color: var(--strength-inactive);
+  color: var(--primary-color);
+  border-color: var(--primary-color);
+}
+
+.import-excel-btn{
+  background-color:var(--profile-text);
+  color:var(--form-bg)
+}
+
+.import-excel-btn:hover{
+  background-color:var(--profile-text-hover );
+  color:var(--profile-text)
+}
+
+.reset-excel-btn{
+  background-color: var(--primary-color-hover);
+   color:var(--form-bg)
+}
+.reset-excel-btn:hover{
+  background-color: var(--strength-inactive);
+  color: var(--primary-color);
+
+}
+
+
+
